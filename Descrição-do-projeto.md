@@ -21,6 +21,7 @@ Essa fase vai ser localizada na galeria do rock a noite, onde o jogador terá qu
 * Paranapiacaba (fase 3)
 Paranapiacaba: Essa será a segunda fase do jogo onde passaremos pelos trilhos e trilhas da cidade, encontraremos o Veado-Madeiro e o Tucano
 
+![](https://www.reporterdiario.com.br/wp-content/uploads/2022/04/sistema-funicular-foto-antiga-300x225.jpg)
 
 * Liberdade (fase 4)
 A fase localizada na liberdade, o jogador vai localizar uma jiboia e uma arara, e terá que se esconder atrás de pilares e barraquinha.
