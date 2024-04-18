@@ -12,11 +12,12 @@
 * Clube de futebol (fase 1)
 Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador poderá se esconder do vilão no vestiário e atrás das placas das propagandas. 
 
- ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg/640px-Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg) 
-
+![](https://vejasp.abril.com.br/wp-content/uploads/2016/12/dsc-4290.jpeg?quality=70&strip=info&w=720&h=440&crop=1)
 
 * Galeria do Rock (fase 2)
 Essa fase vai ser localizada na galeria do rock a noite, onde o jogador terá que localizar dois pica-paus espalhados nesse local, o jogador poderá se esconder nos banheiros e embaixo de escadas.
+
+ ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg/640px-Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg) 
 
 * Paranapiacaba (fase 3)
 Paranapiacaba: Essa será a segunda fase do jogo onde passaremos pelos trilhos e trilhas da cidade, encontraremos o Veado-Madeiro e o Tucano
