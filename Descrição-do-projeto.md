@@ -1,0 +1,29 @@
+## Tema
+**Terror / Suspense**
+
+## Personagens
+
+* Guarda florestal (Protagonista e jogador)
+* Traficante (Vilão/Lobisomem)
+* Animais (Tucano, Veado-Madeiro, Pica-Pau, Arara, Jiboia e Quati)
+
+## Fases
+
+* Clube de futebol (fase 1)
+Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador poderá se esconder do vilão no vestiário e atrás das placas das propagandas. 
+
+* Galeria do Rock (fase 2)
+Essa fase vai ser localizada na galeria do rock a noite, onde o jogador terá que localizar dois pica-paus espalhados nesse local, o jogador poderá se esconder nos banheiros e embaixo de escadas.
+
+* Paranapiacaba (fase 3)
+Paranapiacaba: Essa será a segunda fase do jogo onde passaremos pelos trilhos e trilhas da cidade, encontraremos o Veado-Madeiro e o Tucano
+
+* Liberdade (fase 4)
+A fase localizada na liberdade, o jogador vai localizar uma jiboia e uma arara, e terá que se esconder atrás de pilares e barraquinha.
+
+## Musicas
+As musicas serão para ambientação dos locais e farão referencias aos mesmos 
+
+## Referencias
+* Slenderman
+* The joy of the cretion
