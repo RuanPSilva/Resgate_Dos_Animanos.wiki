@@ -4,7 +4,7 @@
 ## Personagens
 
 * Guarda florestal (Protagonista e jogador)
-* Traficante (Vilão/Lobisomem)
+* Lobisomem (Vilão)
 * Animais (Tucano, Veado-Madeiro, Pica-Pau, Arara, Jiboia e Quati)
 
 ## Fases
