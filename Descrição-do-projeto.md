@@ -13,8 +13,7 @@
   - Será o protagonista do jogo e o personagem que o jogador irá controlar. O objetivo dele é resgatar os animais capturados pelo Lobisomem sem ser pego.  
 
 * Lobisomem 
-  - d
-
+  - GF ARROBANDO VIADINHO
 ## Fases
 * Clube de futebol (fase 1)
 Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador poderá se esconder do vilão no vestiário e atrás das placas das propagandas. 
