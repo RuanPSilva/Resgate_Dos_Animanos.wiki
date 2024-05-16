@@ -3,12 +3,19 @@
 
 ## Personagens
 
-* Guarda florestal (Protagonista e jogador)
-* Lobisomem (Vilão)
+* Guarda florestal
+* Lobisomem
 * Animais (Tucano, Veado-Madeiro, Pica-Pau, Arara, Jiboia e Quati)
 
-## Fases
+##Descrição dos personagens
+  
+* Guarda florestal
+  - Será o protagonista do jogo, tendo que resgatar os animais e 
 
+* Lobisomem 
+  - d
+
+## Fases
 * Clube de futebol (fase 1)
 Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador poderá se esconder do vilão no vestiário e atrás das placas das propagandas. 
 
