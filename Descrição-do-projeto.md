@@ -5,7 +5,7 @@
 
 * Guarda florestal
 * Lobisomem
-* Animais (Tucano, Veado-Madeiro, Pica-Pau, Arara, Jiboia e Quati)
+* Animais (Tucano, Veado - Madeiro, Pica-Pau, Arara, Jiboia e Quati)
 
 ##Descrição dos personagens
   
@@ -13,7 +13,7 @@
   - Será o protagonista do jogo, tendo que resgatar os animais e 
 
 * Lobisomem 
-  - d
+  - Ele será o "Vilão" do jogo, incapacitando o guarda de resgatar os animais, ele irá "proteger" os animais para que o guarda não pegue eles
 
 ## Fases
 * Clube de futebol (fase 1)
