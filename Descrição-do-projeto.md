@@ -5,15 +5,16 @@
 
 * Guarda florestal
 * Lobisomem
-* Animais (Tucano, Veado-Madeiro, Pica-Pau, Arara, Jiboia e Quati)
+* Animais (Tucano, Veado - Madeiro, Pica-Pau, Arara, Jiboia e Quati)
 
-##Descrição dos personagens
+## Descrição dos personagens
   
 * Guarda florestal (Everaldo)
   - Será o protagonista do jogo e o personagem que o jogador irá controlar. O objetivo dele é resgatar os animais capturados pelo Lobisomem sem ser pego.  
 
 * Lobisomem 
-  -
+  - O lobisomem é o "Vilão", ele irá impedir que o guarda florestal vulgo "Everaldo" resgate os animais.
+
 ## Fases
 * Clube de futebol (fase 1)
 Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador poderá se esconder do vilão no vestiário e atrás das placas das propagandas. 
