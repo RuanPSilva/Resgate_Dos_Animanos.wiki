@@ -18,22 +18,22 @@
 * Animais capturados 
  - O Lobisomem capturou 6 espécies diferentes de animais são elas:
 
- * Tucano (Tucano-de-bico-preto)
+ * Tucano (Tucano-de-bico-preto) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/a8e8c53f-852d-42b6-881e-4d60114b3fe1)
 
- * Veado (Veado Mateiro)
+ * Veado (Veado Mateiro) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/cbd73b0d-b2a2-4256-998d-a0b13bc39eb5)
 
- * Pica Pau (Pica-pau-de-cabeça-amarela)
+ * Pica Pau (Pica-pau-de-cabeça-amarela) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/23c6f227-d19c-46d6-aacc-3f7ee173e21c)
 
- * Arara (Arara Canindé)
+ * Arara (Arara Canindé) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/f0cfdfb0-355e-450b-a1cb-a61fc2648dcc)
 
- * Jiboia (Boa atlântica)
+ * Jiboia (Boa atlântica) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/bf1c8257-1af5-474f-80c7-745f47e9d129)
 
- * Quati (Quati-de-cauda-anelada)
+ * Quati (Quati-de-cauda-anelada) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/ae5640c3-1b04-46cb-acbd-edda5054cada)
 
 
