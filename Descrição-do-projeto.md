@@ -7,10 +7,11 @@
 * Lobisomem
 * Animais (Tucano, Veado - Madeiro, Pica-Pau, Arara, Jiboia e Quati)
 
-## Descrição dos personagens
+## Descrição dos personagens + Paleta de cores
   
 * Guarda florestal (Everaldo)
   - Será o protagonista do jogo e o personagem que o jogador irá controlar. O objetivo dele é resgatar os animais capturados pelo Lobisomem sem ser pego.  
+
 
 * Lobisomem 
   - O lobisomem é o "Vilão", ele irá impedir que o guarda florestal "Everaldo" resgate os animais, perseguindo ele durante as fases do jogo. Para dificultar o trabalho do protagonista o Lobisomem escondeu os animais em diferentes lugares são eles, um Clube de Futebol, a Galeria do Rock, Paranapiacaba e o bairro Liberdade. 
@@ -36,6 +37,7 @@
  * Quati (Quati-de-cauda-anelada) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/ae5640c3-1b04-46cb-acbd-edda5054cada)
 
+ - Os animais não possuem uma paleta de cor única para o jogo, suas cores são referentes aos animais da vida real e suas  respectivas espécies 
 
 ## Fases
 * Clube de futebol (fase 1)
