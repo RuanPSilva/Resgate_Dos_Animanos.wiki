@@ -11,12 +11,15 @@
   
 * Guarda florestal (Everaldo)
   - Será o protagonista do jogo e o personagem que o jogador irá controlar. O objetivo dele é resgatar os animais capturados pelo Lobisomem sem ser pego.  
-  - As suas cores serão neutras sendo assim algo mais leve e também não muito chamativo, a intenção das cores neutras e para que os animais não sejam espantados ou sinta-se ameaçados com algo tão chamativo 
+  
+- As suas cores serão neutras sendo assim algo mais leve e também não muito chamativo, a intenção das cores neutras e para que os animais não sejam espantados ou sinta-se ameaçados com algo tão chamativo 
+(Bege, marrom)
 
 * Lobisomem 
   - O lobisomem é o "Vilão", ele irá impedir que o guarda florestal "Everaldo" resgate os animais, perseguindo ele durante as fases do jogo. Para dificultar o trabalho do protagonista o Lobisomem escondeu os animais em diferentes lugares são eles, um Clube de Futebol, a Galeria do Rock, Paranapiacaba e o bairro Liberdade. 
 
-  - As cores do lobo serão cores mais intensas fazendo assim ele ser um ser de energia negativa e maléfica, Sendo completamente diferente do nosso guarda florestal 
+  - As cores do lobo serão cores mais intensas fazendo assim ele ser um ser de energia negativa e maléfica, Sendo completamente diferente do nosso guarda florestal (Preta, siciliano e cinza)
+
 * Animais capturados 
  - O Lobisomem capturou 6 espécies diferentes de animais são elas:
 
