@@ -87,7 +87,7 @@ A fase localizada na liberdade, o jogador vai localizar uma jiboia e uma arara, 
 ## Músicas
 As músicas serão para ambientação dos locais e farão referencias aos mesmos 
 
-## Referencias
+## Referências
 * Slenderman
 * The joy of the cretion
 * Devour
