@@ -15,10 +15,14 @@
 - As suas cores serão neutras sendo assim algo mais leve e também não muito chamativo, a intenção das cores neutras e para que os animais não sejam espantados ou sinta-se ameaçados com algo tão chamativo 
 (Bege, marrom)
 
+![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e92f787a-0b13-463a-af14-b5da0a6b9b02)
+
 * Lobisomem 
   - O lobisomem é o "Vilão", ele irá impedir que o guarda florestal "Everaldo" resgate os animais, perseguindo ele durante as fases do jogo. Para dificultar o trabalho do protagonista o Lobisomem escondeu os animais em diferentes lugares são eles, um Clube de Futebol, a Galeria do Rock, Paranapiacaba e o bairro Liberdade. 
 
   - As cores do lobo serão cores mais intensas fazendo assim ele ser um ser de energia negativa e maléfica, Sendo completamente diferente do nosso guarda florestal (Preta, siciliano e cinza)
+
+![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b644539e-a83e-4614-9c4b-dddeb28e9e4b)
 
 * Animais capturados 
  - O Lobisomem capturou 6 espécies diferentes de animais são elas:
@@ -63,6 +67,8 @@ Paranapiacaba: Essa será a segunda fase do jogo onde passaremos pelos trilhos e
 A fase localizada na liberdade, o jogador vai localizar uma jiboia e uma arara, e terá que se esconder atrás de pilares e barraquinha.
 
 ![](https://visita.ai/wp-content/uploads/2022/01/liberdade-sao-paulo.jpg)
+
+![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e1c9467b-d535-4f5c-8e38-e8c81dd9cabc)
 
 ## Musicas
 As musicas serão para ambientação dos locais e farão referencias aos mesmos 
