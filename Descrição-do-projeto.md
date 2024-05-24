@@ -51,36 +51,37 @@
 * Clube de futebol (fase 1)
 Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador poderá se esconder do vilão no vestiário e atrás das placas das propagandas. 
 
-###Imagem Real
+### Imagem Real
 ![](https://vejasp.abril.com.br/wp-content/uploads/2016/12/dsc-4290.jpeg?quality=70&strip=info&w=720&h=440&crop=1)
 
-###Concept Art
+### Concept Art
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/910e4626-e85c-433a-8319-df155520acc5)
 
 * Galeria do Rock (fase 2)
 Essa fase vai ser localizada na galeria do rock a noite, onde o jogador terá que localizar dois pica-paus espalhados nesse local, o jogador poderá se esconder nos banheiros e embaixo de escadas.
 
-###Imagem Real
+### Imagem Real
  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg/640px-Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg) 
 
-###Concept art
+### Concept art
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a49038c1-58d4-442c-9aec-c306a870deb8)
 
 * Paranapiacaba (fase 3)
 Paranapiacaba: Essa será a segunda fase do jogo onde passaremos pelos trilhos e trilhas da cidade, encontraremos o Veado-Madeiro e o Tucano
-###Imagem Real
+
+### Imagem Real
 ![](https://www.reporterdiario.com.br/wp-content/uploads/2022/04/sistema-funicular-foto-antiga-300x225.jpg)
 
-###Concept art
+### Concept art
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/d46e5a1d-8ac7-4d86-b465-2dc770f60680)
 
 * Liberdade (fase 4)
 A fase localizada na liberdade, o jogador vai localizar uma jiboia e uma arara, e terá que se esconder atrás de pilares e barraquinha.
 
-###Imagem Real
+### Imagem Real
 ![](https://visita.ai/wp-content/uploads/2022/01/liberdade-sao-paulo.jpg)
 
-###Concept art
+### Concept art
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e1c9467b-d535-4f5c-8e38-e8c81dd9cabc)
 
 ## Musicas
