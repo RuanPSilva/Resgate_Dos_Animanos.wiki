@@ -24,7 +24,7 @@
 
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b644539e-a83e-4614-9c4b-dddeb28e9e4b)
 
-* Animais capturados 
+### Animais capturados 
  - O Lobisomem capturou 6 espécies diferentes de animais são elas:
 
  * Tucano (Tucano-de-bico-preto) <br>
