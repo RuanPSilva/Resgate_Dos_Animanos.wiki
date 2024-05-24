@@ -84,10 +84,10 @@ A fase localizada na liberdade, o jogador vai localizar uma jiboia e uma arara, 
 ### Concept art
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e1c9467b-d535-4f5c-8e38-e8c81dd9cabc)
 
-## Musicas
-As musicas serão para ambientação dos locais e farão referencias aos mesmos 
+## Músicas
+As músicas serão para ambientação dos locais e farão referencias aos mesmos 
 
 ## Referencias
 * Slenderman
 * The joy of the cretion
-*Devour
+* Devour
