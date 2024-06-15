@@ -31,7 +31,7 @@ Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela 
 ### Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
 
-### Tela de Vitoria 
+### Tela de Vitória 
 Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões (Próxima Fase, Voltar ao Menu e Sair) e uma mensagem que diz "Parabéns. Você resgatou todos os animais"
 
 ## Lobisomem 
