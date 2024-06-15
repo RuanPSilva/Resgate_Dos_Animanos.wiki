@@ -21,4 +21,4 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
-Com um menu simples, apenas dois 
+Um menu simples, apenas dois botões e o local de fundo. 
