@@ -1,19 +1,17 @@
-https://youtu.be/IJKIL2oD7nw
 
-### Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui as únicas luzes são da sua lanterna e do luar, resgate o "veado - madeiro" sem ser pego pelo Lobisomem. 
-
+## Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui as únicas luzes são da sua lanterna e do luar, resgate o "veado - madeiro" sem ser pego pelo Lobisomem..
 
 
-https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
-(Pasta da Fase 2)
+Programação: Gabriel Faria e Pedro Ferraz
 
-Programação: Pedro Ferraz e Gabriel Faria
-
-Modelagem: Pedro Ferraz e assets (lobisomem, animais e cenário)
+Modelagem: Pedro Ferraz com apoio dos "Assents" ( Animais e cenário)
 
 ## Movimentação
+Usamos a as movimentações "padrões" de qualquer jogo e aplicamos no nosso como:
 
-Nosso jogo possui uma movimentação padrão (W, A, S e D) e com os adicionais de pulo (barra de espaço) e corrida (tecla R).
+* Movimentação padrão (W, A, S e D)  
+* Pulo (barra de espaço) 
+* Corrida (tecla R).
 
 ## Raycast
 
@@ -49,4 +47,13 @@ No momento que o jogador entra em uma área de colisão associada ao Lobisomem u
 Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". 
 O JumpScare é um susto, onde rapidamente o lobisomem vai aparecer na tela acompanhado de um grito.
 
+Links para visualização:
+
+(Video para a visualizção da segunda fase)
+
+https://youtu.be/IJKIL2oD7nw
+
+(Link para a pasta da Fase 2)
+
+https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
 
