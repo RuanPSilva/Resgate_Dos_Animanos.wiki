@@ -49,7 +49,7 @@ O JumpScare é um susto, onde rapidamente o lobisomem vai aparecer na tela acomp
 
 Links para visualização:
 
-(Video para a visualizção da segunda fase)
+(Video para a visualização da segunda fase)
 
 * https://youtu.be/IJKIL2oD7nw
 
