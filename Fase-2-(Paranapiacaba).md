@@ -51,9 +51,9 @@ Links para visualização:
 
 (Video para a visualizção da segunda fase)
 
-https://youtu.be/IJKIL2oD7nw
+* https://youtu.be/IJKIL2oD7nw
 
 (Link para a pasta da Fase 2)
 
-https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
+* https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
 
