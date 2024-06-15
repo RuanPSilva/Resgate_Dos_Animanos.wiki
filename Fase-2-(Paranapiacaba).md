@@ -8,4 +8,5 @@ https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive
 (Pasta da Fase 2)
 
 Programação: Pedro Ferraz e Gabriel Faria
+
 Modelagem: Pedro Ferraz e assets (lobisomem, animais e cenário)
