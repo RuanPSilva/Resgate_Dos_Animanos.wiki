@@ -26,21 +26,23 @@ Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena 
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "R" (corrida).
 
+![tELA](https://github.com/RuanPSilva/EnredoSp/assets/128431007/9a90af47-3f1c-4c5e-8016-b16ef3cb6315)
 
-![Tela Guarda](https://github.com/RuanPSilva/EnredoSp/assets/128431007/5b839593-edab-4a52-bc8e-e667b05a5cfd)
+
 
 ## Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
 
 
-![Tela perdeu](https://github.com/RuanPSilva/EnredoSp/assets/128431007/6f87bd0b-7244-4efb-bff7-61f42d48365b)
+![Tela derrota](https://github.com/RuanPSilva/EnredoSp/assets/128431007/971e7473-3be5-4ca6-96a3-a450922e4405)
 
 
 ## Tela de Vitória 
 Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões (Próxima Fase, Voltar ao Menu e Sair) e uma mensagem que diz "Parabéns. Você resgatou todos os animais"
 
+![Tela Win](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b88bcae1-d01c-451c-b4c4-fe2ef3406209)
 
-![Tela ganhou](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b6f1f947-c709-4232-8ea3-af5e4f1a0bfc)
+
 
 # Lobisomem 
 
