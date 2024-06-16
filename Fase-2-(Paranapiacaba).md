@@ -12,7 +12,7 @@
 
 * https://youtu.be/IJKIL2oD7nw
 
-## Link da pasta com os códigos
+## Link para projeto no drive
 
 * https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
 
