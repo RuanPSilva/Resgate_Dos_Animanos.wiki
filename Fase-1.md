@@ -16,18 +16,31 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
-### Tela de Inicio
+## Tela de Inicio
 Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena como fundo.
 
-### Durante o jogo
+
+![Tela inicial](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a7396677-7c0c-430f-a4a5-7807756c7038)
+
+##  Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "R" (corrida).
 
-### Tela de Derrota
+
+![Tela Guarda](https://github.com/RuanPSilva/EnredoSp/assets/128431007/5b839593-edab-4a52-bc8e-e667b05a5cfd)
+
+## Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
 
-### Tela de Vitória 
+
+![Tela perdeu](https://github.com/RuanPSilva/EnredoSp/assets/128431007/6f87bd0b-7244-4efb-bff7-61f42d48365b)
+
+
+## Tela de Vitória 
 Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões (Próxima Fase, Voltar ao Menu e Sair) e uma mensagem que diz "Parabéns. Você resgatou todos os animais"
+
+
+![Tela ganhou](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b6f1f947-c709-4232-8ea3-af5e4f1a0bfc)
 
 # Lobisomem 
 
