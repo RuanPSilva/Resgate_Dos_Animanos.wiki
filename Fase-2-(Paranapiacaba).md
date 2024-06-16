@@ -10,10 +10,11 @@ Modelagem: Pedro Ferraz com apoio dos "Assents" ( Animais e cenário)
 
 ![Cenario](https://github.com/RuanPSilva/EnredoSp/assets/128431007/3733e5b7-432b-4139-8c69-121e231f8065)
 
-## Links para visualização do jogo e pasta para jogo:
-
+## Link da GamePlay no youtube
 
 * https://youtu.be/IJKIL2oD7nw
+
+## Link da pasta com os códigos
 
 * https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
 
