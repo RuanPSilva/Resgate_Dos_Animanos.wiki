@@ -6,8 +6,11 @@ Programação: Gabriel Faria e Pedro Ferraz
 
 Modelagem: Pedro Ferraz com apoio dos "Assents" ( Animais e cenário)
 
+## Fotos da tela do jogo 
 
-Links para visualização do jogo e pasta para jogo:
+![Cenario](https://github.com/RuanPSilva/EnredoSp/assets/128431007/3733e5b7-432b-4139-8c69-121e231f8065)
+
+## Links para visualização do jogo e pasta para jogo:
 
 
 * https://youtu.be/IJKIL2oD7nw
