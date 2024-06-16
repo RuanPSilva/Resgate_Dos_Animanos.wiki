@@ -4,7 +4,7 @@
 
 # Dupla: Gabriel Faria e Pedro Ferraz
 
-## Fotos da tela do jogo 
+### Fotos da tela do jogo 
 
 ![Cenario](https://github.com/RuanPSilva/EnredoSp/assets/128431007/3733e5b7-432b-4139-8c69-121e231f8065)
 
