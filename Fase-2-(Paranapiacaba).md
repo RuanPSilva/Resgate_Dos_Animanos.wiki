@@ -1,8 +1,7 @@
 
-## Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui as únicas luzes são da sua lanterna e do luar, resgate o "veado - madeiro" sem ser pego pelo Lobisomem..
+## Dupla: Gabriel Faria e Pedro Ferraz
 
-
-# Dupla: Gabriel Faria e Pedro Ferraz
+# Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui as únicas luzes são da sua lanterna e do luar, resgate o "veado - madeiro" sem ser pego pelo Lobisomem.
 
 ### Fotos da tela do jogo 
 
