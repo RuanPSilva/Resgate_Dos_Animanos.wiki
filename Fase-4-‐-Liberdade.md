@@ -2,6 +2,10 @@
 
 Um bairro em São Paulo que nos leva ao Japão, na Liberdade encontre os quatis capturados pelo Lobisomem.
 
+## Construção do cenário
+No cenário utilizamos assets da loja e modelagens feita no Blender.
+![Design sem nome (1)](https://github.com/RuanPSilva/EnredoSp/assets/127630556/9c606439-9042-424d-a804-f6b54890fe5a) <br>
+
 ## Movimentação
 Usamos a as movimentações "padrões" de qualquer jogo e aplicamos no nosso como:
 
