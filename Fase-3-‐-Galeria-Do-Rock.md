@@ -1,4 +1,4 @@
-# Liberdade## Dupla: Gabriel Faria - Pedro Ferraz
+# Galeria do Rock ## Dupla: Leonardo Macedo - Ruan Pablo
 
 Um bairro em São Paulo que nos leva ao Japão, na Liberdade encontre os quatis capturados pelo Lobisomem.
 ## Link para o Projeto e GamePlay no Drive
