@@ -1,6 +1,7 @@
 # Galeria do Rock ## Dupla: Leonardo Macedo - Ruan Pablo
 
-Um bairro em São Paulo que nos leva ao Japão, na Liberdade encontre os quatis capturados pelo Lobisomem.
+Nessa terceira fase, o Guarda (jogador) tem que ir atrás das araras (5) que o Lobisomen capturou em um Clube de Futebol.
+
 ## Link para o Projeto e GamePlay no Drive
 - <a href = "https://drive.google.com/drive/folders/1zNq1Amg7sjMQTQAlvKILR2macPo1DOEz?usp=sharing"> Fase 1 - Clube de Futebol (Projeto e GamePlay no Drive)</a>
 
