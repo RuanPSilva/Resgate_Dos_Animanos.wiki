@@ -51,7 +51,7 @@ Definimos um alvo (o jogador) assim o Lobisomem irá persegui-lo durante toda a 
 
 ### Música de Perseguição 
 
-Um áudio 3D adiconado ao Lobisomen que aumenta quanto mais chega perto, aumentando a tensão do jogo.
+Um áudio 3D adicionado ao Lobisomen que aumenta quanto mais chega perto, aumentando a tensão do jogo.
 
 ### JumpScare
 
