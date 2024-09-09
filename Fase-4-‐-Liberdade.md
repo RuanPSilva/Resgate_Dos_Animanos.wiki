@@ -1,1 +1,3 @@
-# Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui as únicas luzes são da sua lanterna e do luar, resgate o "veado - madeiro" sem ser pego pelo Lobisomem.
+# Liberdade## Dupla: Gabriel Faria - Pedro Ferraz
+
+Um bairro em São Paulo que nos leva ao Japão, na Liberdade encontre os quatis capturados pelo Lobisomem.
