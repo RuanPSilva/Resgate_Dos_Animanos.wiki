@@ -1,8 +1,6 @@
-# Galeria Do Rock
-## Dupla: Leonardo Macêdo - Ruan Pablo
+# Liberdade## Dupla: Gabriel Faria - Pedro Ferraz
 
-Nessa terceira fase, o Guarda (jogador) tem que ir atrás das Araras (5) que o Lobisomen capturou Na Galeria Do Rock.
-
+Um bairro em São Paulo que nos leva ao Japão, na Liberdade encontre os quatis capturados pelo Lobisomem.
 ## Link para o Projeto e GamePlay no Drive
 - <a href = "https://drive.google.com/drive/folders/1zNq1Amg7sjMQTQAlvKILR2macPo1DOEz?usp=sharing"> Fase 1 - Clube de Futebol (Projeto e GamePlay no Drive)</a>
 
