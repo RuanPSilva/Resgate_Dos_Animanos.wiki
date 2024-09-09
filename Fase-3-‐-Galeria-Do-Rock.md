@@ -1,4 +1,4 @@
-# Galeria do Rock ## Dupla: Leonardo Macedo - Ruan Pablo
+# Galeria do Rock FAZ O L Dupla: Leonardo Macedo - Ruan Pablo
 
 Nessa terceira fase, o Guarda (jogador) tem que ir atrás das araras (5) que o Lobisomen capturou em um Clube de Futebol.
 
