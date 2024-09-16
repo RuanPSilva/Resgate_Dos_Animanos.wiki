@@ -12,7 +12,7 @@
 * Guarda florestal (Everaldo)
   - Será o protagonista do jogo e o personagem que o jogador irá controlar. O objetivo dele é resgatar os animais capturados pelo Lobisomem sem ser pego.  
   
-- As suas cores serão neutras sendo assim algo mais leve e também não muito chamativo, a intenção das cores neutras e para que os animais não sejam espantados ou sinta-se ameaçados com algo tão chamativo 
+  - As suas cores serão neutras sendo assim algo mais leve e também não muito chamativo, a intenção das cores neutras e para que os animais não sejam espantados ou sinta-se ameaçados com algo tão chamativo 
 (Bege escuro e cinza escuro)
 
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e92f787a-0b13-463a-af14-b5da0a6b9b02)
