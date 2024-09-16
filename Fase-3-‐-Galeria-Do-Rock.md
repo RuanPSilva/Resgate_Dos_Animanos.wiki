@@ -42,7 +42,9 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 ![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
 
 # Hinge Joint <br>
-Usamos o Hinge Joint para fazer uma porta.
+Usamos o Hinge Joint para fazer uma porta.<br>
+![Captura de tela 2024-09-16 102424](https://github.com/user-attachments/assets/16e6ac36-0a75-4226-92f4-f28e4ff2b1d4)
+
 
 
 # Lobisomem 
