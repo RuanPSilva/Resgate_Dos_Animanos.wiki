@@ -7,7 +7,7 @@ Nessa terceira fase, o Guarda (jogador) tem que ir atrás das araras (5) que o L
 
 ## Construção do cenário
 No cenário utilizamos assets da loja e modelagens feita no Blender.
-![Design sem nome (1)](https://github.com/RuanPSilva/EnredoSp/assets/127630556/9c606439-9042-424d-a804-f6b54890fe5a) <br>
+![Captura de tela 2024-09-13 080501](https://github.com/user-attachments/assets/74baf140-5d7a-4172-9c3d-e0b8f203076b) <br>
 
 
 ## Movimentação
@@ -23,31 +23,30 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
-![Tela inicial](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a7396677-7c0c-430f-a4a5-7807756c7038)
+![image](https://github.com/user-attachments/assets/6b5b02c3-893b-49f7-b0f1-aa6ecab3fb96)
 
 ##  Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
 
-![tELA](https://github.com/RuanPSilva/EnredoSp/assets/128431007/9a90af47-3f1c-4c5e-8016-b16ef3cb6315)
-
-
-
 ## Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
 
 
-![Tela derrota](https://github.com/RuanPSilva/EnredoSp/assets/128431007/971e7473-3be5-4ca6-96a3-a450922e4405)
+![image](https://github.com/user-attachments/assets/3d04eefb-9bad-4fa1-bd09-23677ac5bf9f)
 
 
 ## Tela de Vitória 
 Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões (Próxima Fase, Voltar ao Menu e Sair) e uma mensagem que diz "Parabéns. Você resgatou todos os animais"
 
-![Tela Win](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b88bcae1-d01c-451c-b4c4-fe2ef3406209)
+![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
 
+# Hinge Joint <br>
+Usamos o Hinge Joint para fazer uma porta.
 
 
 # Lobisomem 
+![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
 
 ### Movimentação 
 
