@@ -28,7 +28,7 @@ Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena 
 
 ![Tela inicial](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a7396677-7c0c-430f-a4a5-7807756c7038)
 
-###  Durante o jogo
+### Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "R" (corrida).
 
