@@ -20,6 +20,8 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
+![image](https://github.com/user-attachments/assets/6b5b02c3-893b-49f7-b0f1-aa6ecab3fb96)
+
 ### Tela de Inicio
 Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena como fundo.
 
@@ -42,15 +44,16 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 ![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
 
 ## Lobisomem 
+![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
 
 ### Movimentação 
-Definimos um alvo (o jogador) assim o Lobisomem irá persegui-lo durante toda a cena.
+Definimos um alvo (o jogador) assim o Lobisomem irá persegui-lo durante toda a cena e colocamos animações dele andando.
 
 ### Música de Perseguição 
-No momento que o jogador entra em uma área de colisão associada ao Lobisomem uma música vai começar a tocar aumentando a tensão do jogo.
+Um áudio 3D adicionado ao Lobisomen que aumenta quanto mais chega perto, aumentando a tensão do jogo.
 
 ### JumpScare
 Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". 
-O JumpScare é um susto, onde rapidamente o lobisomem vai aparecer na tela acompanhado de um grito.
+O JumpScare é um susto, onde aparece o Lobisomen gritando com uma animação e emitindo um som alto. Feita com a Timeline do Unity (CutScene)
 
 https://github.com/RuanPSilva/EnredoSp/assets/127630556/d1bc2d3d-f452-483b-a272-0e8490ce10a9
