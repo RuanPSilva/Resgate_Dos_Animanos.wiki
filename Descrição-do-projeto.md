@@ -1,4 +1,4 @@
-## Tema
+# Tema
 **Terror / Suspense**
 
 ## Personagens
