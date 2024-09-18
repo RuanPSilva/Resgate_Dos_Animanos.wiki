@@ -43,7 +43,8 @@
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/23c6f227-d19c-46d6-aacc-3f7ee173e21c)
 
  * ### Arara (Arara Canindé) <br>
-![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/f0cfdfb0-355e-450b-a1cb-a61fc2648dcc)
+![Arara](https://github.com/user-attachments/assets/f0c498b1-2644-4bf6-bd09-8c0b6171b8c3)
+
 
  * ### Jiboia (Boa atlântica) <br>
 ![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/bf1c8257-1af5-474f-80c7-745f47e9d129)
