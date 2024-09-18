@@ -15,7 +15,9 @@
   - As suas cores serão neutras sendo assim algo mais leve e também não muito chamativo, a intenção das cores neutras e para que os animais não sejam espantados ou sinta-se ameaçados com algo tão chamativo 
 (Bege escuro e cinza escuro)
 
-![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e92f787a-0b13-463a-af14-b5da0a6b9b02)
+![GuardaArte](https://github.com/user-attachments/assets/961899a9-8c08-4024-a0c1-7c37ef782faa)
+
+
 
 * ### Lobisomem 
   - O lobisomem é o "Vilão", ele irá impedir que o guarda florestal "Everaldo" resgate os animais, perseguindo ele durante as fases do jogo. Para dificultar o trabalho do protagonista o Lobisomem escondeu os animais em diferentes lugares são eles:
@@ -28,29 +30,35 @@
 
   - As cores do lobo serão cores mais intensas fazendo assim ele ser um ser de energia negativa e maléfica, Sendo completamente diferente do nosso guarda florestal (Preto e roxo)
 
-![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/b644539e-a83e-4614-9c4b-dddeb28e9e4b)
+![LobiArte](https://github.com/user-attachments/assets/fa07935f-ac81-479b-85f2-755cec2b5cb8)
+
 
 ### Animais capturados 
   - O Lobisomem capturou 6 espécies diferentes de animais são elas:
 
  * ### Tucano (Tucano-de-bico-preto) <br>
-![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/a8e8c53f-852d-42b6-881e-4d60114b3fe1)
+![Tucano](https://github.com/user-attachments/assets/e9d4425c-8d14-4683-938c-3c848da8155a)
+
 
  * ### Veado (Veado Mateiro) <br>
-![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/cbd73b0d-b2a2-4256-998d-a0b13bc39eb5)
+![Veado](https://github.com/user-attachments/assets/0ef9801f-b7ed-4a4e-9a64-d9648cc3cca7)
+
 
  * ### Pica Pau (Pica-pau-de-cabeça-amarela) <br>
-![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/23c6f227-d19c-46d6-aacc-3f7ee173e21c)
+![PicaPau](https://github.com/user-attachments/assets/1a6a0564-4b11-41b4-b4b0-46a1b9197517)
+
 
  * ### Arara (Arara Canindé) <br>
-![Arara](https://github.com/user-attachments/assets/f0c498b1-2644-4bf6-bd09-8c0b6171b8c3)
+![Arara](https://github.com/user-attachments/assets/a99510da-9d4e-4671-8532-cee2a59347a5)
+
 
 
  * ### Jiboia (Boa atlântica) <br>
-![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/bf1c8257-1af5-474f-80c7-745f47e9d129)
+![Cobra](https://github.com/user-attachments/assets/5a50cb5d-41f9-4375-bc4a-7561e474a5bf)
+
 
  * ### Quati (Quati-de-cauda-anelada) <br>
-![image](https://github.com/RuanPSilva/EnredoSp/assets/127872183/ae5640c3-1b04-46cb-acbd-edda5054cada)
+![Quati](https://github.com/user-attachments/assets/71387099-9575-4350-90a9-0e9454641d31)
 
   - Os animais não possuem uma paleta de cor única para o jogo, suas cores são referentes aos animais da vida real e suas  respectivas espécies 
 
@@ -58,38 +66,49 @@
 * Clube de futebol (fase 1)
 Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador deve procurar no campo, vestiário e nos arredores.
 
-### Imagem Real
-![](https://vejasp.abril.com.br/wp-content/uploads/2016/12/dsc-4290.jpeg?quality=70&strip=info&w=720&h=440&crop=1)
-
-### Concept Art
-![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/910e4626-e85c-433a-8319-df155520acc5)
-
 * Galeria do Rock (fase 2)
 Galeria do Rock: Essa fase vai ser localizada na galeria do rock, onde o jogador terá que localizar dois pica-paus espalhados nesse local, o jogador deve procurar em frente ao shopping e dentro do próprio.
-
-### Imagem Real
- ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg/640px-Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg) 
-
-### Concept art
-![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a49038c1-58d4-442c-9aec-c306a870deb8)
 
 * Paranapiacaba (fase 3)
 Paranapiacaba: Nessa fase do jogo onde se passa no distrito "Paranapiacaba" passaremos pelos trilhos e trilhas da cidade, encontre o Veado-Madeiro.
 
-### Imagem Real
-![](https://www.reporterdiario.com.br/wp-content/uploads/2022/04/sistema-funicular-foto-antiga-300x225.jpg)
-
-### Concept art
-![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/d46e5a1d-8ac7-4d86-b465-2dc770f60680)
-
 * Liberdade (fase 4)
 Liberdade: A fase localizada na Liberdade, o jogador vai localizar os quatis, dentro de lojas e na avenida do tradicional bairro japonês. 
 
-### Imagem Real
-![](https://visita.ai/wp-content/uploads/2022/01/liberdade-sao-paulo.jpg)
+## Imagens reais
+Essas imagens foram utilizadas como referencias para as concepts arts
 
-### Concept art
-![image](https://github.com/RuanPSilva/EnredoSp/assets/128431007/e1c9467b-d535-4f5c-8e38-e8c81dd9cabc)
+* ## Clube de futebol
+![ClubeRefere](https://github.com/user-attachments/assets/9213fff8-1f89-4ec3-84ca-47faefc98257)
+
+* ## Galeria do Rock
+![GaleriaArte](https://github.com/user-attachments/assets/d5c91b3d-cc89-4f5c-9dd9-9deee62a6b11)
+
+* ## Paranapiacaba
+
+![ParanapiacabaRefere](https://github.com/user-attachments/assets/3e12b17e-52f9-4510-92f7-3b5bf3c2f6a2)
+
+* ## Liberdade
+
+![LiberdadeRefere](https://github.com/user-attachments/assets/f5d9924c-5bbe-4009-8d1e-10dc7072db34)
+
+## Concepts arts
+
+* ## Clube de futebol
+
+![ClubeArte](https://github.com/user-attachments/assets/1231679c-f9ad-4c49-a6d5-ae783079c00c)
+
+* ## Galeria do Rock
+
+![GaleriaArte](https://github.com/user-attachments/assets/b0116e3e-e4cb-4eb1-a62e-03619cd9fbb9)
+
+* ## Paranapiacaba
+
+![ParanapiacabaArte](https://github.com/user-attachments/assets/6b836993-d315-4530-b88d-7dae686cdeb6)
+
+* ## Liberdade
+
+![LiberdadeArte](https://github.com/user-attachments/assets/82e26ae5-cb1d-4800-b324-708b73499ab8)
 
 ## Músicas
 As músicas serão para ambientação dos locais e farão referencias aos mesmos 
