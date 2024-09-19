@@ -61,5 +61,3 @@ Um áudio 3D adicionado ao Lobisomen que aumenta quanto mais chega perto, aument
 ### JumpScare
 Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". 
 O JumpScare é um susto, onde aparece o Lobisomen gritando com uma animação e emitindo um som alto. Feita com a Timeline do Unity (CutScene)
-
-https://github.com/RuanPSilva/EnredoSp/assets/127630556/d1bc2d3d-f452-483b-a272-0e8490ce10a9
