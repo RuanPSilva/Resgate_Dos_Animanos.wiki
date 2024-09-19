@@ -29,7 +29,7 @@ Um menu simples, com botões que levam o jogador a iniciar o jogo, ver as fases,
 
 ### Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
-Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "R" (corrida).
+Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
 
 ![image](https://github.com/user-attachments/assets/6b5b02c3-893b-49f7-b0f1-aa6ecab3fb96)
 
