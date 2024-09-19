@@ -57,9 +57,7 @@ Definimos um alvo (o jogador) assim o Lobisomem irá persegui-lo durante toda a 
 No momento que o jogador entra em uma área de colisão associada ao Lobisomem uma música vai começar a tocar aumentando a tensão do jogo.
 
 ### JumpScare
-Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". 
-O JumpScare é um susto, onde rapidamente o lobisomem vai aparecer na tela acompanhado de um grito.
-
+Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". O JumpScare é um susto, onde aparece o Lobisomen gritando com uma animação e emitindo um som alto. Feita com a Timeline do Unity (CutScene)<br>
 ## Link da GamePlay no youtube
 
 * https://youtu.be/IJKIL2oD7nw
