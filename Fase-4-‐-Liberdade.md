@@ -22,8 +22,8 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 ## Hud
 
 ### Tela de Inicio
-Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena como fundo.
-![Tela inicial](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a7396677-7c0c-430f-a4a5-7807756c7038)
+Um menu simples, com botões que levam o jogador a iniciar o jogo, ver as fases, história e tutorial.
+![image](https://github.com/user-attachments/assets/b5cd977f-f949-430a-b01c-d8162a934ccf)
 
 ###  Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
