@@ -21,10 +21,6 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 ## Hud
 
 
-### Tela de Inicio
-Um menu simples, com botões que levam o jogador a iniciar o jogo, ver as fases, história e tutorial.
-![image](https://github.com/user-attachments/assets/b5cd977f-f949-430a-b01c-d8162a934ccf)
-
 ### Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
