@@ -31,7 +31,7 @@ Um menu simples, com botões que levam o jogador a iniciar o jogo, ver as fases,
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "R" (corrida).
 
-![tELA](https://github.com/RuanPSilva/EnredoSp/assets/128431007/9a90af47-3f1c-4c5e-8016-b16ef3cb6315)
+![image](https://github.com/user-attachments/assets/6b5b02c3-893b-49f7-b0f1-aa6ecab3fb96)
 
 ### Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
