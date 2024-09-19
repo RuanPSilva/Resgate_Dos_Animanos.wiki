@@ -64,19 +64,24 @@
 
 ## Fases
 * Clube de futebol (fase 1)
-Clube de futebol: Será a primeira fase onde  o jogador terá que encontrar as jiboias, o jogador deve procurar no campo, vestiário e nos arredores.
+
+ Será a primeira fase onde  o jogador terá que encontrar as jiboias, o jogador deve procurar no campo, vestiário e nos arredores.
 
 * Paranapiacaba (fase 2)
-Paranapiacaba: Nessa fase do jogo onde se passa no distrito "Paranapiacaba" passaremos pelos trilhos e trilhas da cidade, encontre o Veado-Madeiro
+
+ Nessa fase do jogo onde se passa no distrito "Paranapiacaba" passaremos pelos trilhos e trilhas da cidade, encontre o Veado-Madeiro
 
 * Galeria do Rock (fase 3)
-Galeria do Rock: Essa fase vai ser localizada na galeria do rock, onde o jogador terá que localizar  as araras espalhados no local, o jogador deve procurar em frente ao shopping e dentro do próprio.
+
+Essa fase vai ser localizada na galeria do rock, onde o jogador terá que localizar  as araras espalhados no local, o jogador deve procurar em frente ao shopping e dentro do próprio.
 
 * Liberdade (fase 4)
-Liberdade: A fase localizada na Liberdade, o jogador vai localizar os quatis, dentro de lojas e na avenida do tradicional bairro japonês. 
+
+ A fase localizada na Liberdade, o jogador vai localizar os quatis, dentro de lojas e na avenida do tradicional bairro japonês. 
 
 * Labirinto - Jardim Botânico (fase final)
-Labirinto - Jardim Botânico: Agora é a hora de escapar do lobisomem com os animais a salvo, passe pelo labirinto enquanto resgata os últimos "animanos" (Tucano e Pica-Pau). Não adianta se esconder... porque o lobisomem sempre irá te achar
+
+ Agora é a hora de escapar do lobisomem com os animais a salvo, passe pelo labirinto enquanto resgata os últimos "animanos" (Tucano e Pica-Pau). Não adianta se esconder... porque o lobisomem sempre irá te achar
 
 ## Imagens reais
 Essas imagens foram utilizadas como referencias para as concepts arts
