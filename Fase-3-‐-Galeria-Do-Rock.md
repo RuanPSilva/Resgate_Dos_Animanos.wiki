@@ -3,8 +3,7 @@
 
 Nessa terceira fase, o Guarda (jogador) tem que ir atrás das araras (5) que o Lobisomen capturou na Galeria Do Rock.
 
-## Link para o Projeto e GamePlay no Drive
-- <a href = "https://drive.google.com/drive/folders/1zNq1Amg7sjMQTQAlvKILR2macPo1DOEz?usp=sharing"> Fase 1 - Clube de Futebol (Projeto e GamePlay no Drive)</a>
+
 
 ## Construção do cenário
 No cenário utilizamos assets da loja e modelagens feita no Blender.
@@ -45,13 +44,17 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 Ao chegar na área de colisão e clicar 'F' ela abre<br>
 ![image](https://github.com/user-attachments/assets/a37a9c57-f5db-4e5f-b8d8-5f93895dc009)
 
-## Sustos aleátorios
+## Sustos aleatórios
 Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
+![WhatsApp Image 2024-09-19 at 16 50 37](https://github.com/user-attachments/assets/3cecb192-d375-4fe3-b319-f1d866cc4993)
+
 
 ## Fixed Joint
 Usamos o Fixed Joint para grudar a lanterna na câmera principal, para que ao rotacionar a câmera a lanterna vai junto.
 ![image](https://github.com/user-attachments/assets/7e37e020-fb8b-40d8-b9ef-0d743c501644)
 
+## Trilha Sonora
+Adicionamos uma trilha sonora ao fundo para manter um clima de suspense e tensão
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
 
@@ -65,7 +68,7 @@ Um áudio 3D adicionado ao Lobisomen que aumenta quanto mais chega perto, aument
 Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". 
 O JumpScare é um susto, onde aparece o Lobisomen gritando com uma animação e emitindo um som alto. Feita com a Timeline do Unity (CutScene)
 
-https://github.com/RuanPSilva/EnredoSp/assets/127630556/d1bc2d3d-f452-483b-a272-0e8490ce10a9
+
 
 
 
