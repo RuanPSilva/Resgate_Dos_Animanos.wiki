@@ -43,8 +43,8 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 ![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
 
 ## Porta 
-Ao chegar na área de colisão e clicar 'F' ela abre<br>
-![image](https://github.com/user-attachments/assets/a37a9c57-f5db-4e5f-b8d8-5f93895dc009)
+Ao chegar na área de colisão e clicar 'F' ela abre.<br>
+![image](https://github.com/user-attachments/assets/3ae4bed1-1567-4b02-bda8-66474f885e02)
 
 ## Sustos aleatórios
 Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
