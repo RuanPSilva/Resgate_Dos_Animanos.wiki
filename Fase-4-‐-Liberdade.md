@@ -25,7 +25,8 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 ###  Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
-
+### Distância
+Calcula a distância do animal mais próximo do Player e mostra na tela.
 ![image](https://github.com/user-attachments/assets/6b5b02c3-893b-49f7-b0f1-aa6ecab3fb96)
 
 ### Tela de Derrota
