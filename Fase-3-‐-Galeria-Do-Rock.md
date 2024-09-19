@@ -24,11 +24,6 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 ## Hud
 
 
-
-### Tela de Inicio
-Um menu simples, com botões que levam o jogador a iniciar o jogo, ver as fases, história e tutorial.
-![image](https://github.com/user-attachments/assets/b5cd977f-f949-430a-b01c-d8162a934ccf)
-
 ###  Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
@@ -47,9 +42,8 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 ![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
 
 ## Hinge Joint <br>
-Usamos o Hinge Joint para fazer uma porta.<br>
-![Captura de tela 2024-09-16 102424](https://github.com/user-attachments/assets/16e6ac36-0a75-4226-92f4-f28e4ff2b1d4)
-
+Usamos o Hinge Joint para fazer uma porta. Ao chegar perto e clicar 'F' ela abre<br>
+![image](https://github.com/user-attachments/assets/a37a9c57-f5db-4e5f-b8d8-5f93895dc009)
 
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
