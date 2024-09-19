@@ -46,20 +46,20 @@ https://github.com/user-attachments/assets/f9abd70a-e3b3-4030-9132-8be355dc8cd6
 
 
 
-## Porta 
+### Porta 
 Ao chegar na área de colisão e clicar 'F' ela abre<br>
 ![image](https://github.com/user-attachments/assets/f59cd883-7944-473d-badb-7656dc29acd9)
 
-## Sustos aleátorios
+### Sustos aleátorios
 Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
 
 ![WhatsApp Image 2024-09-19 at 16 50 37](https://github.com/user-attachments/assets/700a7ad2-00c0-495b-be4c-ab81661e5465)
 
-## Fixed Joint
+### Fixed Joint
 Usamos o Fixed Joint para grudar a lanterna na câmera principal, para que ao rotacionar a câmera a lanterna vai junto.
 ![image](https://github.com/user-attachments/assets/7e37e020-fb8b-40d8-b9ef-0d743c501644)
 
-## Trilha Sonora
+### Trilha Sonora
 Adicionamos uma trilha sonora ao fundo para manter um clima de suspense e tensão
 
 ## Lobisomem 
