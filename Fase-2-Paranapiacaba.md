@@ -64,12 +64,3 @@ No momento que o jogador entra em uma área de colisão associada ao Lobisomem u
 ### JumpScare
 Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". 
 O JumpScare é um susto, onde rapidamente o lobisomem vai aparecer na tela acompanhado de um grito.
-
-## Link da GamePlay no youtube
-
-* https://youtu.be/IJKIL2oD7nw 
-
-## Link para projeto no drive
-
-* https://drive.google.com/file/d/1rDlCwa2CCvdQqrRERh6qCTRWG3tNDLDz/view?usp=drive_link
-
