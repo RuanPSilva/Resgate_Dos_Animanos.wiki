@@ -38,10 +38,11 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 
 ![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
 
-## Hinge Joint <br>
-Usamos o Hinge Joint para fazer uma porta.<br>
-![Captura de tela 2024-09-19 080337](https://github.com/user-attachments/assets/a51b92eb-ceec-4297-8177-b0f7e9fa4058)
+#
 
+## Fixed Joint
+Usamos o Fixed Joint para grudar a lanterna na câmera principal, para que ao rotacionar a câmera a lanterna vai junto.
+![image](https://github.com/user-attachments/assets/7e37e020-fb8b-40d8-b9ef-0d743c501644)
 
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
