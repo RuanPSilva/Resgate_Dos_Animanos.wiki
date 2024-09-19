@@ -6,7 +6,7 @@ Um bairro em São Paulo que nos leva ao Japão, na Liberdade encontre os quatis 
 
 ## Construção do cenário
 No cenário utilizamos assets da loja e modelagens feita no Blender.
-![Captura de tela 2024-09-13 080501](https://github.com/user-attachments/assets/74baf140-5d7a-4172-9c3d-e0b8f203076b) <br>
+![image](https://github.com/user-attachments/assets/28c1981a-e711-4412-b56a-f9a412c6a53c) <br>
 
 
 ## Movimentação
@@ -43,7 +43,7 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 
 ## Hinge Joint <br>
 Usamos o Hinge Joint para fazer uma porta.<br>
-![Captura de tela 2024-09-16 102424](https://github.com/user-attachments/assets/16e6ac36-0a75-4226-92f4-f28e4ff2b1d4)
+![Captura de tela 2024-09-19 080337](https://github.com/user-attachments/assets/a51b92eb-ceec-4297-8177-b0f7e9fa4058)
 
 
 ## Lobisomem 
