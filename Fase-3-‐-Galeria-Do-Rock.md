@@ -23,7 +23,7 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
-![image](https://github.com/user-attachments/assets/6b5b02c3-893b-49f7-b0f1-aa6ecab3fb96)
+
 
 ### Tela de Inicio
 Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena como fundo.
@@ -32,8 +32,9 @@ Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena 
 ###  Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
+![Captura de tela 2024-09-16 100859](https://github.com/user-attachments/assets/74caf952-54e5-4f59-8a6f-12f04058a5c2)
 
-![tELA](https://github.com/RuanPSilva/EnredoSp/assets/128431007/9a90af47-3f1c-4c5e-8016-b16ef3cb6315)
+
 
 ### Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
