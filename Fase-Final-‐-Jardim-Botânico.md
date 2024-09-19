@@ -5,9 +5,8 @@ Fase irá representar o Jardim Botânico de São Paulo, especificamente em um la
 
 ## Construção do cenário
 No cenário utilizamos assets da loja e modelagens feita no Blender.
+![Captura de tela 2024-09-13 080800](https://github.com/user-attachments/assets/b6f91209-8829-4ee6-a069-fd7368a9a9df)
 
-![Cenario](1)
-![d8e381bb-f024-4b08-9627-94fb48834feb](2)
 
 
 ## Movimentação
@@ -24,32 +23,29 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
-### Tela de Inicio
-Um menu simples, apenas dois botões (iniciar e sair do jogo) e o local da cena como fundo.
-
-![Tela inicial](https://github.com/RuanPSilva/EnredoSp/assets/128431007/a7396677-7c0c-430f-a4a5-7807756c7038)
-
 ### Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/10).
-Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "R" (corrida).
-
-![tELA](https://github.com/RuanPSilva/EnredoSp/assets/128431007/9a90af47-3f1c-4c5e-8016-b16ef3cb6315)
+Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift" (corrida).
+![Captura de tela 2024-09-16 100859](https://github.com/user-attachments/assets/87baf8ac-5026-4054-8b61-65ad8844720a)
 
 ### Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
 
-![image](https://github.com/user-attachments/assets/3d04eefb-9bad-4fa1-bd09-23677ac5bf9f)
+![Captura de tela 2024-09-16 100956](https://github.com/user-attachments/assets/3d6c4409-a24b-40de-ab73-f0b4fc366324)
 
 ### Tela de Vitória 
-Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões (Próxima Fase, Voltar ao Menu e Sair) e uma mensagem que diz "Parabéns. Você resgatou todos os animais"
+Ao Completar o labirinto e resgatar os animais toca uma cutscene final onde mostra o Lobo triste e os animais resgatados, após o final vem uma cutscene de créditos onde passa todas as fases com os animais no caminhão comemorando o resgate
 
-![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
+
+
+
+https://github.com/user-attachments/assets/f9abd70a-e3b3-4030-9132-8be355dc8cd6
+
 
 
 ## Hinge Joint <br>
 Usamos o Hinge Joint para fazer as portas que estarão presentes dentro do labirinto<br>
-![Captura de tela 2024-09-16 102424](https://github.com/user-attachments/assets/16e6ac36-0a75-4226-92f4-f28e4ff2b1d4)
-
+![image](https://github.com/user-attachments/assets/43e0cc7e-dc55-4ea7-b66e-de6e7a2c6652)
 
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
