@@ -1,7 +1,7 @@
 # Galeria do Rock 
 ## Dupla: Leonardo Macêdo - Ruan Pablo
 
-Nessa terceira fase, o Guarda (jogador) tem que ir atrás das araras (5) que o Lobisomen capturou em um Clube de Futebol.
+Nessa terceira fase, o Guarda (jogador) tem que ir atrás das araras (5) que o Lobisomen capturou na Galeria Do Rock.
 
 ## Link para o Projeto e GamePlay no Drive
 - <a href = "https://drive.google.com/drive/folders/1zNq1Amg7sjMQTQAlvKILR2macPo1DOEz?usp=sharing"> Fase 1 - Clube de Futebol (Projeto e GamePlay no Drive)</a>
@@ -44,6 +44,9 @@ Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões 
 ## Hinge Joint <br>
 Usamos o Hinge Joint para fazer uma porta. Ao chegar perto e clicar 'F' ela abre<br>
 ![image](https://github.com/user-attachments/assets/a37a9c57-f5db-4e5f-b8d8-5f93895dc009)
+
+## Sustos aleátorios
+Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
 
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
