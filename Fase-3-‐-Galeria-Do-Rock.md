@@ -57,6 +57,7 @@ Usamos o Fixed Joint para grudar a lanterna na câmera principal, para que ao ro
 
 ## Trilha Sonora
 Adicionamos uma trilha sonora ao fundo para manter um clima de suspense e tensão
+
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
 
