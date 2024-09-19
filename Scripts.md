@@ -186,8 +186,69 @@ public class Movimento : MonoBehaviour
 ``` 
 <br>
 
-Um código simples para se movimentar com WASD e pular com a barra de espaço. A função de correr é ativada quando o jogador segura a tecla R e a energia é maior que 0. Portanto, se a tecla R está sendo pressionada, ativa-se o booleano `estaCorrendo` e o método correr. O booleano faz com que a velocidade mude, somando a velocidade de corrida, e o método correr consome 1 ponto de energia enquanto o jogador está correndo e atualiza o valor do slider, que foi vinculado aos atributos `maxValue` e `value` no método start. O método recuperarEnergia verifica se o jogador não está correndo e se a energia é menor que o valor máximo. Caso verdadeiro, ele repete a cada 1 segundo (configurado com `InvokeRepeating` no método `start`), soma 50 à energia e atualiza o valor do slider.<br>
+Um código simples para se movimentar com WASD e pular com a barra de espaço. A função de correr é ativada quando o jogador segura a tecla shift e a energia é maior que 0. Portanto, se a tecla shift está sendo pressionada, ativa-se o booleano `estaCorrendo` e o método correr. O booleano faz com que a velocidade mude, somando a velocidade de corrida, e o método correr consome 1 ponto de energia enquanto o jogador está correndo e atualiza o valor do slider, que foi vinculado aos atributos `maxValue` e `value` no método start. O método recuperarEnergia verifica se o jogador não está correndo e se a energia é menor que o valor máximo. Caso verdadeiro, ele repete a cada 1 segundo (configurado com `InvokeRepeating` no método `start`), soma 50 à energia e atualiza o valor do slider.<br>
 
+# Rotação da Câmera
+``` C#
+
+using System.Collections;
+using UnityEngine.SceneManagement;
+using System.Collections.Generic;
+using UnityEngine;
+using System;
+
+public class RotacaoCamera : MonoBehaviour
+{
+    public Transform corpoPlayer;
+    public Transform cabecaPlayer;
+    public float sensibilidadeCam = 10f;
+
+    float rotationX = 0;
+    float rotationY = 0;
+
+    float angleYmin = -90;
+    float angleYMax = 90;
+
+    float smoothRotx = 0;
+    float smoothRoty = 0;
+
+    float smoothCoefx = 0.05f;
+    float smoothCoefy = 0.05f;
+    private void Start() {
+        
+    }
+private void LateUpdate() {
+    transform.position = cabecaPlayer.position;
+}
+    
+    private void Update() {
+        RotacionarCamera();
+    }
+
+    private void RotacionarCamera()
+    {
+        float verticalDelta = Input.GetAxisRaw("Mouse Y") * sensibilidadeCam;
+        float horizontalDelta = Input.GetAxisRaw("Mouse X") * sensibilidadeCam;
+
+        smoothRotx = Mathf.Lerp(smoothRotx, horizontalDelta, smoothCoefx);
+        smoothRoty = Mathf.Lerp(smoothRoty, verticalDelta, smoothCoefy);
+
+        rotationX += horizontalDelta;
+        rotationY += verticalDelta;
+
+        rotationY = Math.Clamp(rotationY, angleYmin, angleYMax);
+
+          corpoPlayer.localEulerAngles = new Vector3(0, rotationX, 0);
+
+
+        transform.localEulerAngles = new Vector3(-rotationY, rotationX, 0);
+    }
+}
+
+```
+<br>
+
+Esse script faz a rotação de câmera pelo mouse, ele posiciona a câmera na cabeça do Player e limita até onde pode rotacionar simulando seu pescoço. A velocidade de rotação é definida em 'sensibilidadeCam'.<br>
 # Funções do Botão
 
 ``` C#
