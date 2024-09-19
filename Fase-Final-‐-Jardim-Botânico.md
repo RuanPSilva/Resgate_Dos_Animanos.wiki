@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/f9abd70a-e3b3-4030-9132-8be355dc8cd6
 
 ## Porta 
 Ao chegar na área de colisão e clicar 'F' ela abre<br>
-![image](https://github.com/user-attachments/assets/98265315-9ae9-472a-a400-4eb836aab5f0)
+![image](https://github.com/user-attachments/assets/f59cd883-7944-473d-badb-7656dc29acd9)
 
 ## Sustos aleátorios
 Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
@@ -73,9 +73,7 @@ No momento que o jogador entra em uma área de colisão associada ao Lobisomem u
 
 ### JumpScare
 Assim que o Lobisomen colide com o jogador o JumpScare é ativado, o que significa "Game Over". O JumpScare é um susto, onde aparece o Lobisomen gritando com uma animação e emitindo um som alto. Feita com a Timeline do Unity (CutScene)<br>
-## Link da GamePlay no youtube
 
-* https://youtu.be/IJKIL2oD7nw
 
 
 
