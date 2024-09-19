@@ -8,7 +8,7 @@ Temos o nome do jogo, os botões de Iniciar Jogo, Fases, Tutorial e História. O
 
 ## Tela Fases
 Tem as 5 fases onde você pode escolher onde jogar. <br>
--- imagem <br>
+![image](https://github.com/user-attachments/assets/51863c42-8e06-4065-b586-9ea75a2d79c5) <br>
 
 ## Tela Tutorial
 Explica como jogar e os controles do jogo. <br>
