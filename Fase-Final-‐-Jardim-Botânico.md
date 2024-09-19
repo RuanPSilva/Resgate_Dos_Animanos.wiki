@@ -1,5 +1,5 @@
 # Jardim Botânico de São Paulo 
-## Desenvolcedor: João Lucas
+## Desenvolvedor: João Lucas
 
 Fase irá representar o Jardim Botânico de São Paulo, especificamente em um labirinto de arbustos até uma grande cúpula de vidro, onde é protegida uma das maiores floras do Brasil. Aqui as únicas luzes são da sua lanterna. O objetivo da última fase consiste em resgatar dez animais no grande labirinto para resultar em sua conclusão, contudo não pode ser pego pelo Lobisomem.
 
@@ -16,9 +16,8 @@ Usamos a as movimentações "padrões" de qualquer jogo e aplicamos no nosso com
 * Pulo (barra de espaço) 
 * Corrida (Shift Esquerdo).
 * Abrir portas do Labirinto (F)
-
-
 ## Raycast
+
 Utilizamos o Raycast como uma mecânica para salvar os animais, assim completando o objetivo da fase. Quando o animal fica em uma distância especifica e o jogador "mira" nele é possível resgata-lo pressionando o botão esquerdo do mouse.
 
 ## Hud
@@ -27,6 +26,9 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/10).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift" (corrida).
 ![Captura de tela 2024-09-16 100859](https://github.com/user-attachments/assets/87baf8ac-5026-4054-8b61-65ad8844720a)
+## Distância labirinto
+Ao resgatar os 10 animais ao invés de mostrar a distância do animal mais próximo ele passa a mostrar a distância do final do labirinto.
+![image](https://github.com/user-attachments/assets/419c37f2-475f-456e-8c68-cda9c9f04f1d)
 
 ### Tela de Derrota
 Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu e Sair) e uma mensagem que diz "O Lobisomen te pegou"
@@ -44,7 +46,7 @@ https://github.com/user-attachments/assets/f9abd70a-e3b3-4030-9132-8be355dc8cd6
 
 
 ## Hinge Joint <br>
-Usamos o Hinge Joint para fazer as portas que estarão presentes dentro do labirinto<br>
+Usamos o Hinge Joint para fazer as portas que estarão presentes dentro do labirinto ao chegar perto e clicar 'F' ela abre.<br>
 ![image](https://github.com/user-attachments/assets/43e0cc7e-dc55-4ea7-b66e-de6e7a2c6652)
 
 ## Lobisomem 
