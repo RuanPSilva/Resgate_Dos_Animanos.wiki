@@ -26,8 +26,9 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/10).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift" (corrida).
 ![Captura de tela 2024-09-16 100859](https://github.com/user-attachments/assets/87baf8ac-5026-4054-8b61-65ad8844720a)
-## Distância labirinto
-Ao resgatar os 10 animais ao invés de mostrar a distância do animal mais próximo ele passa a mostrar a distância do final do labirinto.
+## Distância 
+Mostra a distância do animal mais próximo do Player, ao resgatar os 10 animais ao invés de mostrar a distância do animal mais próximo ele passa a mostrar a distância do final do labirinto.
+
 ![image](https://github.com/user-attachments/assets/419c37f2-475f-456e-8c68-cda9c9f04f1d)
 
 ### Tela de Derrota
@@ -45,9 +46,21 @@ https://github.com/user-attachments/assets/f9abd70a-e3b3-4030-9132-8be355dc8cd6
 
 
 
-## Hinge Joint <br>
-Usamos o Hinge Joint para fazer as portas que estarão presentes dentro do labirinto ao chegar perto e clicar 'F' ela abre.<br>
-![image](https://github.com/user-attachments/assets/43e0cc7e-dc55-4ea7-b66e-de6e7a2c6652)
+## Porta 
+Ao chegar na área de colisão e clicar 'F' ela abre<br>
+![image](https://github.com/user-attachments/assets/98265315-9ae9-472a-a400-4eb836aab5f0)
+
+## Sustos aleátorios
+Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
+
+![WhatsApp Image 2024-09-19 at 16 50 37](https://github.com/user-attachments/assets/700a7ad2-00c0-495b-be4c-ab81661e5465)
+
+## Fixed Joint
+Usamos o Fixed Joint para grudar a lanterna na câmera principal, para que ao rotacionar a câmera a lanterna vai junto.
+![image](https://github.com/user-attachments/assets/7e37e020-fb8b-40d8-b9ef-0d743c501644)
+
+## Trilha Sonora
+Adicionamos uma trilha sonora ao fundo para manter um clima de suspense e tensão
 
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
