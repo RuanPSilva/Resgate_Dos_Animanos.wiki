@@ -20,7 +20,6 @@ Utilizamos o Raycast como uma mecânica para salvar os animais, assim completand
 
 ## Hud
 
-
 ### Durante o jogo
 No canto superior esquerdo da tela termos um contador de quantos animais foram regatados de um total de quantos restam para serem salvos (Animais Resgatados: 1/5).
 Ainda nesse canto da tela uma barra da cor verde está embaixo do contador, ela representa a estamina do personagem que é perdida ao pressionar a tecla "Shift Esquerdo" (corrida).
@@ -36,6 +35,19 @@ Semelhante a tela de inicio, porém com três botões (Reiniciar, Voltar ao Menu
 Segue o mesmo conceito das telas de Inicio e Derrota, também com três botões (Próxima Fase, Voltar ao Menu e Sair) e uma mensagem que diz "Parabéns. Você resgatou todos os animais"
 
 ![image](https://github.com/user-attachments/assets/83a91409-56cb-400c-a1c6-ab3c7a34073a)
+
+## Sustos aleatórios
+Adicionamos cubos invisíveis pelo mapa, que ao colidir ativa um pequeno susto.
+
+![WhatsApp Image 2024-09-19 at 16 50 37](https://github.com/user-attachments/assets/3cecb192-d375-4fe3-b319-f1d866cc4993)
+
+## Fixed Joint
+Usamos o Fixed Joint para grudar a lanterna na câmera principal, para que ao rotacionar a câmera a lanterna vai junto.
+
+![image](https://github.com/user-attachments/assets/7e37e020-fb8b-40d8-b9ef-0d743c501644)
+
+## Trilha Sonora
+Adicionamos uma trilha sonora ao fundo para manter um clima de suspense e tensão
 
 ## Lobisomem 
 ![image](https://github.com/user-attachments/assets/7c4ef397-0bd8-4378-8ef9-7fa7e20be642)
