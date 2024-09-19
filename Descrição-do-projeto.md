@@ -64,16 +64,19 @@
 
 ## Fases
 * Clube de futebol (fase 1)
-Clube de futebol: Será a primeira fase onde irá encontrar os dois quatis, o jogador deve procurar no campo, vestiário e nos arredores.
+Clube de futebol: Será a primeira fase onde  o jogador terá que encontrar as jiboias, o jogador deve procurar no campo, vestiário e nos arredores.
 
-* Galeria do Rock (fase 2)
-Galeria do Rock: Essa fase vai ser localizada na galeria do rock, onde o jogador terá que localizar dois pica-paus espalhados nesse local, o jogador deve procurar em frente ao shopping e dentro do próprio.
+* Paranapiacaba (fase 2)
+Paranapiacaba: Nessa fase do jogo onde se passa no distrito "Paranapiacaba" passaremos pelos trilhos e trilhas da cidade, encontre o Veado-Madeiro
 
-* Paranapiacaba (fase 3)
-Paranapiacaba: Nessa fase do jogo onde se passa no distrito "Paranapiacaba" passaremos pelos trilhos e trilhas da cidade, encontre o Veado-Madeiro.
+* Galeria do Rock (fase 3)
+Galeria do Rock: Essa fase vai ser localizada na galeria do rock, onde o jogador terá que localizar  as araras espalhados no local, o jogador deve procurar em frente ao shopping e dentro do próprio.
 
 * Liberdade (fase 4)
 Liberdade: A fase localizada na Liberdade, o jogador vai localizar os quatis, dentro de lojas e na avenida do tradicional bairro japonês. 
+
+* Labirinto - Jardim Botânico (fase final)
+Labirinto - Jardim Botânico: Agora é a hora de escapar do lobisomem com os animais a salvo, passe pelo labirinto enquanto resgata os últimos "animanos" (Tucano e Pica-Pau). Não adianta se esconder... porque o lobisomem sempre irá te achar
 
 ## Imagens reais
 Essas imagens foram utilizadas como referencias para as concepts arts
@@ -91,6 +94,10 @@ Essas imagens foram utilizadas como referencias para as concepts arts
 * ## Liberdade
 
 ![LiberdadeRefere](https://github.com/user-attachments/assets/f5d9924c-5bbe-4009-8d1e-10dc7072db34)
+
+* ## Jardim Botânico 
+
+![download](https://github.com/user-attachments/assets/18f118d8-5ab2-418f-b31f-00128f5397d5)
 
 ## Concepts arts
 
