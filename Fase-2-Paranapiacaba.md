@@ -5,7 +5,8 @@ Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui a
 
 ## Construção do cenário
 No cenário utilizamos assets da loja e modelagens feita no Blender.
-[! Cenário]
+
+
 (https://github.com/user-attachments/assets/7d0c703f-4c85-40fb-a1c9-9c6c73955193)
 
 
