@@ -185,6 +185,7 @@ public class Movimento : MonoBehaviour
 
 ``` 
 <br>
+
 ## Andar, pular e correr
 Um código simples para se movimentar com WASD e pular com a barra de espaço. A função de correr é ativada quando o jogador segura a tecla shift e a energia é maior que 0. Portanto, se a tecla shift está sendo pressionada, ativa-se o booleano `estaCorrendo` e o método correr. O booleano faz com que a velocidade mude, somando a velocidade de corrida, e o método correr consome 1 ponto de energia enquanto o jogador está correndo e atualiza o valor do slider, que foi vinculado aos atributos `maxValue` e `value` no método start. O método recuperarEnergia verifica se o jogador não está correndo e se a energia é menor que o valor máximo. Caso verdadeiro, ele repete a cada 1 segundo (configurado com `InvokeRepeating` no método `start`), soma 50 à energia e atualiza o valor do slider.<br>
 
