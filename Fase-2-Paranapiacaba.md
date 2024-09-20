@@ -6,8 +6,7 @@ Essa fase se passa em Paranapiacaba, em uma estação de trem abandonada. Aqui a
 ## Construção do cenário
 No cenário utilizamos assets da loja e modelagens feita no Blender.
 
-![Cenario](https://github.com/RuanPSilva/EnredoSp/assets/128431007/3733e5b7-432b-4139-8c69-121e231f8065)
-![d8e381bb-f024-4b08-9627-94fb48834feb](https://github.com/user-attachments/assets/7d0c703f-4c85-40fb-a1c9-9c6c73955193)
+(https://github.com/user-attachments/assets/7d0c703f-4c85-40fb-a1c9-9c6c73955193)
 
 
 ## Movimentação
